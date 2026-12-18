@@ -1,6 +1,0 @@
-﻿{
-  "customerName": "Иван",
-  "phone": "+79991234567",
-  "address": "ул. Ленина, 1",
-  "items": [{ "flowerId": 1, "quantity": 2 }]
-}
